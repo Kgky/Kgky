@@ -24,4 +24,4 @@ Arabic and French (native) · English (fluent)
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/kais-ghrab-787591389)
+[LinkedIn](https://www.linkedin.com/in/kais-ghrab)
